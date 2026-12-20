@@ -97,3 +97,6 @@ alias 720="yt-dlp -f 'best[height=720]' "
 [[ -f "$HOME/.p10k.zsh" ]] && source "$HOME/.p10k.zsh"
 
 alias claude-mem='bun "/home/bronze/.claude/plugins/marketplaces/thedotmack/plugin/scripts/worker-service.cjs"'
+
+# bun completions
+[ -s "/home/bronze/.bun/_bun" ] && source "/home/bronze/.bun/_bun"
